@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Store</h1>
+
+    <nav>
+        <a href="home.html" class="filter" data-cat="all">Home</a>
+        <a href="Shoes.html" class="filter" data-cat="shoes">Shoes</a>
+        <a href="jeans.html" class="filter" data-cat="jeans">Jeans</a>
+        <a href="t-shirts.html" class="filter" data-cat="tshirt">T-Shirts</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<main>
+    <section class="products" id="product-list">
+
+        <!-- Example Product -->
+             <div class="product" data-category="shoes">
+            <img src="images/shoes1.jpg">
+            <h2>Puma</h2>
+            <p class="price">200</p>
+            <input type="number" min="1" value="1" class="quantity">
+            <button>Add to Cart</button>
+        </div>
+            <div class="product" data-category="shoes">
+            <img src="images/shoes2.jpg">
+            <h2>Jordans</h2>
+            <p class="price">200</p>
+            <input type="number" min="1" value="1" class="quantity">
+            <button>Add to Cart</button>
+        </div>
+        <div class="product" data-category="shoes">
+            <img src="images/shoes3.jpg">
+            <h2>U . S Polo</h2>
+            <p class="price">200</p>
+            <input type="number" min="1" value="1" class="quantity">
+            <button>Add to Cart</button>
+        </div>
+        <div class="product" data-category="shoes">
+            <img src="images/shoes4.jpg">
+            <h2>Nike</h2>
+            <p class="price">200</p>
+            <input type="number" min="1" value="1" class="quantity">
+            <button>Add to Cart</button>
+        </div>
+
+    </section>
+
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
